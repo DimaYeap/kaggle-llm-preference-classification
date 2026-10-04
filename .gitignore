@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Kaggle data and generated outputs
+data/*
+!data/.gitkeep
+artifacts/
+submission.csv
+*.joblib
+*.pkl
+*.pt
+*.bin
+deberta_out/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
